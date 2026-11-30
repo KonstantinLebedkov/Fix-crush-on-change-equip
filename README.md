@@ -5,7 +5,7 @@ Source code for the SKSE plugin distributed on [Nexus Mods](https://www.nexusmod
 | Source directory | Skyrim | SKSE | DLL code version | Status |
 | --- | --- | --- | --- | --- |
 | `src/1.6.1170` | Steam 1.6.1170 | 2.2.8 | 1.0.0 | Previously accepted in game |
-| `src/1.7.104` | Steam 1.7.104 | 2.3.1, Address Library V5 | 1.0.1 | Built and tested offline; game tested, as reported by the mod author |
+| `src/1.7.104` | Steam 1.7.104 | 2.3.1, Address Library V5 | 1.0.1 | It looks ok too. New crushes wasnt found in 1.7.104 |
 
 The plugin guards borrowed inventory `ExtraDataList` references while the inventory menu updates after equipment changes. The original crash log showed `EXCEPTION_ACCESS_VIOLATION` at `SkyrimSE.exe+0155024` on Skyrim 1.6.1170. That address is specific to the old executable and is not a signature for 1.7.104. The specific writer responsible for the original invalid reference was not proven.
 
