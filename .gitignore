@@ -1,0 +1,9 @@
+**/build-native/
+**/.vs/
+*.obj
+*.pdb
+*.dll
+*.lib
+*.map
+*.log
+*.zip
